@@ -57,7 +57,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-3259
+3261
 </text>
 
 
@@ -86,7 +86,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-3454
+3456
 </text>
 
 
@@ -202,7 +202,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-0 days
+1 days
 </text>
 
 
@@ -278,63 +278,63 @@ Top Languages
 <rect
 x="48.00"
 y="370"
-width="661.21"
+width="658.89"
 height="18"
 fill="#f1e05a"/>
 
 
 <rect
-x="709.21"
+x="706.89"
 y="370"
-width="124.85"
+width="124.41"
 height="18"
 fill="#3178c6"/>
 
 
 <rect
-x="834.06"
+x="831.30"
 y="370"
-width="44.64"
+width="46.71"
 height="18"
 fill="#e34c26"/>
 
 
 <rect
-x="878.70"
+x="878.01"
 y="370"
-width="28.01"
+width="28.14"
 height="18"
 fill="#563d7c"/>
 
 
 <rect
-x="906.71"
+x="906.15"
 y="370"
-width="26.76"
+width="27.38"
 height="18"
 fill="#3572A5"/>
 
 
 <rect
-x="933.47"
+x="933.54"
 y="370"
-width="8.84"
+width="8.81"
 height="18"
 fill="#41b883"/>
 
 
 <rect
-x="942.31"
+x="942.35"
 y="370"
-width="5.35"
+width="5.33"
 height="18"
 fill="#da5b0b"/>
 
 
 <rect
-x="947.66"
+x="947.68"
 y="370"
-width="3.91"
+width="3.90"
 height="18"
 fill="#178600"/>
 
@@ -377,7 +377,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-73.14%
+72.89%
 </text>
 
 
@@ -403,7 +403,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-13.81%
+13.76%
 </text>
 
 
@@ -429,7 +429,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-4.94%
+5.17%
 </text>
 
 
@@ -455,7 +455,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-3.10%
+3.11%
 </text>
 
 
@@ -481,7 +481,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-2.96%
+3.03%
 </text>
 
 
@@ -507,7 +507,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-0.98%
+0.97%
 </text>
 
 
