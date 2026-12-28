@@ -57,7 +57,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-3398
+3409
 </text>
 
 
@@ -86,7 +86,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-3595
+3607
 </text>
 
 
@@ -115,7 +115,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-68
+69
 </text>
 
 
@@ -173,7 +173,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-48
+49
 </text>
 
 
@@ -202,7 +202,7 @@ font-family="Arial,sans-serif"
 font-size="23"
 font-weight="700"
 fill="#ffffff">
-0 days
+1 days
 </text>
 
 
@@ -278,79 +278,79 @@ Top Languages
 <rect
 x="48.00"
 y="370"
-width="660.74"
+width="660.79"
 height="18"
 fill="#f1e05a"/>
 
 
 <rect
-x="708.74"
+x="708.79"
 y="370"
-width="123.47"
+width="123.18"
 height="18"
 fill="#3178c6"/>
 
 
 <rect
-x="832.21"
+x="831.97"
 y="370"
-width="46.36"
+width="46.34"
 height="18"
 fill="#e34c26"/>
 
 
 <rect
-x="878.57"
+x="878.31"
 y="370"
-width="27.93"
+width="27.87"
 height="18"
 fill="#563d7c"/>
 
 
 <rect
-x="906.50"
+x="906.18"
 y="370"
-width="27.17"
+width="27.11"
 height="18"
 fill="#3572A5"/>
 
 
 <rect
-x="933.68"
+x="933.29"
 y="370"
-width="8.75"
+width="8.72"
 height="18"
 fill="#41b883"/>
 
 
 <rect
-x="942.42"
+x="942.02"
 y="370"
-width="5.29"
+width="5.28"
 height="18"
 fill="#da5b0b"/>
 
 
 <rect
-x="947.71"
+x="947.30"
 y="370"
-width="3.87"
+width="3.86"
 height="18"
 fill="#178600"/>
 
 
 <rect
-x="951.58"
+x="951.16"
 y="370"
-width="0.15"
+width="0.29"
 height="18"
 fill="#b07219"/>
 
 
 <rect
-x="951.73"
+x="951.45"
 y="370"
-width="0.11"
+width="0.19"
 height="18"
 fill="#701516"/>
 
@@ -377,7 +377,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-73.09%
+73.10%
 </text>
 
 
@@ -403,7 +403,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-13.66%
+13.63%
 </text>
 
 
@@ -455,7 +455,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-3.09%
+3.08%
 </text>
 
 
@@ -481,7 +481,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-3.01%
+3.00%
 </text>
 
 
@@ -533,7 +533,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-0.59%
+0.58%
 </text>
 
 
@@ -575,7 +575,7 @@ y="567"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#ffffff">
-PLpgSQL
+C#
 </text>
 
 <text
@@ -585,7 +585,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-0.02%
+0.03%
 </text>
 
 
@@ -601,7 +601,7 @@ y="567"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#ffffff">
-Batchfile
+PowerShell
 </text>
 
 <text
@@ -611,7 +611,7 @@ text-anchor="end"
 font-family="Arial,sans-serif"
 font-size="15"
 fill="#8b949e">
-0.01%
+0.02%
 </text>
 
 
